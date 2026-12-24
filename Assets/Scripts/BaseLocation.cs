@@ -18,12 +18,6 @@ public abstract class BaseLocation : MonoBehaviour
     private void Start()
     {
         GameManager.Instance.OnPostRound += GameManager_OnPostRound;
-        GameManager.Instance.OnPreRound += GameManager_OnPreRound;
-    }
-
-    private void GameManager_OnPreRound(object sender, System.EventArgs e)
-    {
-        
     }
 
     private void GameManager_OnPostRound(object sender, System.EventArgs e)

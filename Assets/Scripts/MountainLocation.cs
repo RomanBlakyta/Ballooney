@@ -30,7 +30,7 @@ public class MountainLocation : BaseLocation
         {
             if (Resources.Instance.GetWood() >= woodRequired)
             {
-                Resources.Instance.DistractAllWood();
+                Resources.Instance.SpendAllWood();
                 Debug.Log("You won!");
             }      
         }

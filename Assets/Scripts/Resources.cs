@@ -20,7 +20,7 @@ public class Resources : MonoBehaviour
         wood += newWood;
     }
 
-    public int DistractAllWood()
+    public int SpendAllWood()
     {
         int leftWood = wood;
         wood = 0;

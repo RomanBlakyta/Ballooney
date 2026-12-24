@@ -9,17 +9,11 @@ public class PitLocation : BaseLocation
         isSafe = false;
         name = "Pit";
         GameManager.Instance.OnPostRound += GameManager_OnPostRound;
-        GameManager.Instance.OnPreRound += GameManager_OnPreRound;
     }
 
     private void Update()
     {
         DestroyCharacters();
-    }
-
-    private void GameManager_OnPreRound(object sender, System.EventArgs e)
-    {
-
     }
 
     private void GameManager_OnPostRound(object sender, System.EventArgs e)
@@ -48,6 +42,6 @@ public class PitLocation : BaseLocation
 
     private void ActivateLocation()
     {
-        //activates if min 1 player standing in post pase
+        
     }
 }

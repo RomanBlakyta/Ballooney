@@ -33,6 +33,7 @@ public class GameManager : MonoBehaviour
         day++;
     }
 
+    /*
     private void Update()
     {
         switch (state)
@@ -46,6 +47,7 @@ public class GameManager : MonoBehaviour
                 break;
         }
     }
+    */
 
     public int GetDay()
     {
