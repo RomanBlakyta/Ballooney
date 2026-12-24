@@ -16,4 +16,10 @@ public class ObserveCloudUI : MonoBehaviour
         safeCloud.SetActive(false);
         deadCloud.SetActive(true);
     }
+
+    public void HideCloud()
+    {
+        safeCloud.SetActive(false);
+        deadCloud.SetActive(false);
+    }
 }

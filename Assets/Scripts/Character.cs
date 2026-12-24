@@ -37,6 +37,7 @@ public class Character : MonoBehaviour
             character = this,
             scale = 1.3f,
         });
+        observeCloudUI.HideCloud();
     }
 
     private void OnMouseDrag()
