@@ -1,8 +1,8 @@
 using UnityEngine;
 
-public class Resources : MonoBehaviour
+public class ResourceManager : MonoBehaviour
 {
-    public static Resources Instance { get; private set; }
+    public static ResourceManager Instance { get; private set; }
     private int wood;
 
     private void Awake()
